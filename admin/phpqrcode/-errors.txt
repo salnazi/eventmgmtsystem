@@ -1,0 +1,408 @@
+2026-01-03 23:25:11: <br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\frame_1.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrspec.php</b> on line <b>568</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_0\mask_21_0.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_1\mask_21_1.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_2\mask_21_2.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_3\mask_21_3.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_4\mask_21_4.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_5\mask_21_5.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_6\mask_21_6.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_7\mask_21_7.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+2026-01-03 23:26:01: <br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\frame_1.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrspec.php</b> on line <b>568</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_0\mask_21_0.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_1\mask_21_1.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_2\mask_21_2.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_3\mask_21_3.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_4\mask_21_4.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_5\mask_21_5.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_6\mask_21_6.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_7\mask_21_7.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+2026-01-04 10:55:14: <br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\frame_1.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrspec.php</b> on line <b>568</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_0\mask_21_0.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_1\mask_21_1.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_2\mask_21_2.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_3\mask_21_3.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_4\mask_21_4.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_5\mask_21_5.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_6\mask_21_6.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_7\mask_21_7.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+2026-01-04 11:02:30: <br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\frame_1.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrspec.php</b> on line <b>568</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_0\mask_21_0.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_1\mask_21_1.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_2\mask_21_2.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_3\mask_21_3.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_4\mask_21_4.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_5\mask_21_5.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_6\mask_21_6.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_7\mask_21_7.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+2026-01-04 11:02:46: <br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\frame_1.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrspec.php</b> on line <b>568</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_0\mask_21_0.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_1\mask_21_1.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_2\mask_21_2.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_3\mask_21_3.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_4\mask_21_4.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_5\mask_21_5.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_6\mask_21_6.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_7\mask_21_7.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+2026-01-04 11:33:33: <br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\frame_1.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrspec.php</b> on line <b>568</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_0\mask_21_0.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_1\mask_21_1.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_2\mask_21_2.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_3\mask_21_3.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_4\mask_21_4.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_5\mask_21_5.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_6\mask_21_6.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_7\mask_21_7.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+2026-01-04 12:05:38: <br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\frame_1.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrspec.php</b> on line <b>568</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_0\mask_21_0.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_1\mask_21_1.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_2\mask_21_2.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_3\mask_21_3.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_4\mask_21_4.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_5\mask_21_5.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_6\mask_21_6.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_7\mask_21_7.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+2026-01-04 12:07:34: <br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\frame_1.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrspec.php</b> on line <b>568</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_0\mask_21_0.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_1\mask_21_1.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_2\mask_21_2.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_3\mask_21_3.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_4\mask_21_4.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_5\mask_21_5.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_6\mask_21_6.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_7\mask_21_7.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+2026-01-04 12:07:41: <br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\frame_1.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrspec.php</b> on line <b>568</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_0\mask_21_0.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_1\mask_21_1.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_2\mask_21_2.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_3\mask_21_3.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_4\mask_21_4.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_5\mask_21_5.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_6\mask_21_6.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_7\mask_21_7.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+2026-01-04 12:07:49: <br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\frame_1.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrspec.php</b> on line <b>568</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_0\mask_21_0.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_1\mask_21_1.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_2\mask_21_2.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_3\mask_21_3.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_4\mask_21_4.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_5\mask_21_5.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_6\mask_21_6.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_7\mask_21_7.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+2026-01-04 12:09:58: <br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\frame_1.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrspec.php</b> on line <b>568</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_0\mask_21_0.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_1\mask_21_1.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_2\mask_21_2.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_3\mask_21_3.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_4\mask_21_4.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_5\mask_21_5.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_6\mask_21_6.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_7\mask_21_7.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+2026-01-04 12:10:20: <br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\frame_1.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrspec.php</b> on line <b>568</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_0\mask_21_0.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_1\mask_21_1.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_2\mask_21_2.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_3\mask_21_3.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_4\mask_21_4.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_5\mask_21_5.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_6\mask_21_6.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\cache\mask_7\mask_21_7.dat): Failed to open stream: No such file or directory in <b>F:\xampp\htdocs\11Project\JA_Projects\gate-pass\phpqrcode\qrmask.php</b> on line <b>155</b><br />
